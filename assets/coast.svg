@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 198" width="900" height="198" role="img" aria-labelledby="title">
+<title id="title">ASCII sunset on the Goan coast, with a lighthouse, sailboat and palm</title>
+<style>
+text {
+  font: 16px 'Liberation Mono', 'Courier New', monospace;
+  font-variant-ligatures: none;
+  white-space: pre;
+}
+rect { fill: #151b23 }
+g { fill: #d1d7e0 }
+.sun, .light, .glow { fill: #e3b341 }
+.sea { fill: #79c0ff }
+.stars { fill: #9198a1 }
+@media (prefers-color-scheme: light) {
+  rect { fill: #f6f8fa }
+  g { fill: #24292f }
+  .sun, .light, .glow { fill: #9a6700 }
+  .sea { fill: #0969da }
+  .stars { fill: #59636e }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .light { animation: beacon 5s ease-in-out infinite }
+  .boat { animation: bob 5.8s ease-in-out infinite }
+  .glow, .sea { animation: swell 3.1s ease-in-out infinite alternate }
+  .glow.alt, .sea.alt { animation-direction: alternate-reverse; animation-delay: -1.3s }
+  .stars { animation: twinkle 6.6s ease-in-out infinite alternate }
+}
+@keyframes beacon {
+  0%, 40%, 100% { opacity: 1 }
+  60%, 78% { opacity: .22 }
+}
+@keyframes bob {
+  0%, 100% { transform: translate(0, 1.2px) }
+  48% { transform: translate(-2px, -2.6px) }
+}
+@keyframes swell {
+  from { opacity: .55; transform: translateX(-3px) }
+  to { opacity: 1; transform: translateX(3px) }
+}
+@keyframes twinkle { from { opacity: .4 } to { opacity: 1 } }
+</style>
+<rect width="900" height="198" rx="7"/>
+<g class="lighthouse" xml:space="preserve">
+  <text x="157.2" y="30">|</text>
+  <text x="147.6" y="46.5">/_\</text>
+  <text x="138" y="63">|   |</text>
+  <text x="118.8" y="79.5">==|___|==</text>
+  <text x="138" y="96">/   \</text>
+  <text x="128.4" y="112.5">/  _  \</text>
+  <text x="90" y="129">___/  |_|  \___</text>
+  <text x="70.8" y="145.5">_/   |       |   \__</text>
+  <text x="42" y="162">.-'     |___n___|      '-.</text>
+  <text x="42" y="178.5">'------------------------'</text>
+</g>
+<g class="light" xml:space="preserve">
+  <text x="157.2" y="63">*</text>
+</g>
+<g class="boat" xml:space="preserve">
+  <text x="474" y="63">|\</text>
+  <text x="474" y="79.5">| \</text>
+  <text x="445.2" y="96">/| |  \</text>
+  <text x="435.6" y="112.5">/ | |   \</text>
+  <text x="426" y="129">/__| |____\</text>
+  <text x="416.4" y="145.5">______|______</text>
+  <text x="426" y="162">\_________/</text>
+</g>
+<g class="bird" xml:space="preserve">
+  <text x="301.2" y="63">_   _</text>
+  <text x="310.8" y="79.5">'-'</text>
+  <text x="368.4" y="96">_ _</text>
+  <text x="378" y="112.5">'</text>
+</g>
+<g class="palm" xml:space="preserve">
+  <text x="790.8" y="79.5">\|/</text>
+  <text x="781.2" y="96">--*--</text>
+  <text x="781.2" y="112.5">_/|\</text>
+  <text x="781.2" y="129">/</text>
+  <text x="742.8" y="145.5">___/____</text>
+  <text x="714" y="162">.-'        '-.</text>
+  <text x="704.4" y="178.5">'--------------'</text>
+</g>
+<g class="sun" xml:space="preserve">
+  <text x="646.8" y="46.5">_..._</text>
+  <text x="627.6" y="63">.'     '.</text>
+  <text x="618" y="79.5">/         \</text>
+  <text x="618" y="96">\         /</text>
+  <text x="627.6" y="112.5">'._____.'</text>
+</g>
+<g class="sea" xml:space="preserve">
+  <text x="310.8" y="162">~    ~~                    ~</text>
+</g>
+<g class="sea alt" xml:space="preserve">
+  <text x="330" y="178.5">~     ~    ~~   ~     ~~    ~</text>
+</g>
+<g class="glow" xml:space="preserve">
+  <text x="637.2" y="145.5">~~~~~</text>
+</g>
+<g class="glow alt" xml:space="preserve">
+  <text x="627.6" y="162">~~~~~~~</text>
+</g>
+<g class="glow" xml:space="preserve">
+  <text x="646.8" y="178.5">~~</text>
+</g>
+<g class="stars" xml:space="preserve">
+  <text x="368.4" y="30">.                                       .</text>
+  <text x="224.4" y="46.5">.                               .</text>
+  <text x="70.8" y="79.5">.</text>
+</g>
+</svg>
